@@ -10,4 +10,4 @@ As with any major surgery, otoplasty poses risks such as bleeding, infection or 
 
 Rhinoplasty, commonly called a nose job, is one of the most sought after cosmetic procedures in adults. While the nose is growing, the maxillary sinuses develop and elongate the shape of the face, preparing it for adulthood. Unfortunately, your child's nose won't be fully grown until they are 16 to 18 years old but it's never too early to visit with a doctor if the child is depressed or withdrawn or is being bullied due to the shape or size of their nose, especially if there is an easily correctable disfigurement that doesn't involve restructuring of cartilage or nasal tissue.
 
-For otoplasty, rhinoplasty or even birthmark and mole removal, search for [plastic surgery puyallup wa](https://hubpages.com/health/Plastic-Surgery-Can-Change-Your-Life), today and learn more about the procedures available.
+For otoplasty, rhinoplasty or even birthmark and mole removal, search for [plastic surgery puyallup wa](https://cascadeeyeskin.quora.com/Plastic-Surgery-Can-Change-Your-Life), today and learn more about the procedures available.
